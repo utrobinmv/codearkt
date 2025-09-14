@@ -42,7 +42,9 @@ def deepseek_small_context() -> LLM:
 
 @pytest.fixture
 def gpt_5_mini() -> LLM:
-    return LLM(model_name="gpt-5-mini", tool_choice="auto")
+    #return LLM(model_name="gpt-5-mini", tool_choice="auto")
+    return LLM(model_name="deepseek/deepseek-chat-v3-0324", tool_choice="auto")
+
 
 
 @pytest.fixture

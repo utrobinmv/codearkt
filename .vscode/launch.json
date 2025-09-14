@@ -1,0 +1,48 @@
+{
+    // Используйте IntelliSense, чтобы узнать о возможных атрибутах.
+    // Наведите указатель мыши, чтобы просмотреть описания существующих атрибутов.
+    // Для получения дополнительной информации посетите: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: codearkt.gradio",
+            "type": "python",
+            "python": "/home/joefox/.pyvenv/base/bin/python",
+            "request": "launch",
+            "envFile": "${workspaceFolder}/.vscode/dev.env",
+            "cwd": "${workspaceFolder}",
+            "module": "codearkt.gradio",
+            "args": ["--port",
+                "5055"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: codearkt.terminal",
+            "type": "python",
+            "python": "/home/joefox/.pyvenv/base/bin/python",
+            "request": "launch",
+            "envFile": "${workspaceFolder}/.vscode/dev.env",
+            "cwd": "${workspaceFolder}",
+            "module": "codearkt.terminal",
+            "args": ["--port",
+                "5055"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: run",
+            "type": "python",
+            "python": "/home/joefox/.pyvenv/base/bin/python3",
+            "request": "launch",
+            "envFile": "${workspaceFolder}/.vscode/dev.env",
+            "cwd": "${workspaceFolder}",
+            "program": "${workspaceFolder}/run.py",
+            "args": [],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+    ]
+}
